@@ -327,7 +327,7 @@ public class DexterPublisher extends Recorder {
 			bufwriter.write(dexterPassword);
 			bufwriter.close();
 		} catch (Exception e) {
-			System.out.println("Error occured while attempting to write to file: " + e.getMessage());
+			System.out.println("Error occurred while attempting to write to file: " + e.getMessage());
 		}
 	}
 
@@ -348,7 +348,7 @@ public class DexterPublisher extends Recorder {
 			bufwriter.write(dexterPassword);
 			bufwriter.close();
 		} catch (Exception e) {
-			System.out.println("Error occured while attempting to write to file: " + e.getMessage());
+			System.out.println("Error occurred while attempting to write to file: " + e.getMessage());
 		}
 	}
 
@@ -375,7 +375,7 @@ public class DexterPublisher extends Recorder {
 			bufwriter.write("}\n");
 			bufwriter.close();
 		} catch (Exception e) {
-			System.out.println("Error occured while attempting to write to file: " + e.getMessage());
+			System.out.println("Error occurred while attempting to write to file: " + e.getMessage());
 		}
 	}
 

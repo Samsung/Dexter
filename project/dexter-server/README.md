@@ -26,7 +26,7 @@ $ docker run --restart=always --name=<YOUR_CONTAINER_NAME> -td -p 4982:4982 --en
 
 where:
    -  `<DBHOST>` - address of Dexter database (in order to create database, use create_dexter_db.sh)
-   - `<DBNAME` - name of Dexter database
+   - `<DBNAME>` - name of Dexter database
    - `<DBUSER>` - database user name
    - `<DBPASSWORD>` - database user password
    - `<IMAGE_NAME>` - (optional) your image name 
@@ -75,7 +75,7 @@ http://localhost:4982/defect
 ```
 
 ## Vagrant commands
-Here is some essential commands what we will use.
+Here are some essential commands we will use.
 ```
 > vagrant up : start
 > vagrant ssh : login into Dexter Server

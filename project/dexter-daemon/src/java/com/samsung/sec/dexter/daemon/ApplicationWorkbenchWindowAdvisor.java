@@ -322,7 +322,7 @@ public class ApplicationWorkbenchWindowAdvisor extends WorkbenchWindowAdvisor {
     private void runUpdateJob() {
         final IDexterClient client = DexterUIActivator.getDefault().getDexterClient();
         if (client == null) {
-            throw new DexterRuntimeException("cann't check Dexter Update because DexterClient is null");
+            throw new DexterRuntimeException("can't check Dexter Update because DexterClient is null");
         }
 
         updateJob = new Job("Waiting to connect Dexter Server...") {
@@ -358,7 +358,7 @@ public class ApplicationWorkbenchWindowAdvisor extends WorkbenchWindowAdvisor {
         }
 
         if (!P2Util.addRepository(agent, updateUrl)) {
-            DexterDaemonActivator.LOG.error("could not add Dexter Daemon Update repostory!");
+            DexterDaemonActivator.LOG.error("could not add Dexter Daemon Update repository!");
             monitor.done();
             return;
         }

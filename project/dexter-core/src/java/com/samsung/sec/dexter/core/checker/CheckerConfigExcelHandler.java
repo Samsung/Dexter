@@ -73,7 +73,7 @@ public class CheckerConfigExcelHandler {
 			workbook = new XSSFWorkbook(fis);
 			return workbook.getSheet(DexterConfig.SHEET_NAME_OF_CHECKER_CONFIG);
 		} catch (Exception e) {
-			throw new DexterRuntimeException(e.getMessage() + " (Check if the document is encripted)", e);
+			throw new DexterRuntimeException(e.getMessage() + " (Check if the document is encrypted)", e);
 		} finally {
 			DexterUtil.handleClosingFileInputStream(fis);
 		}
