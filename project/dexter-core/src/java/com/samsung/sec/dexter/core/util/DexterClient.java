@@ -188,7 +188,7 @@ public class DexterClient implements IDexterClient, IDexterStandaloneListener {
         assert Strings.isNullOrEmpty(fileName) == false;
 
         if (Strings.isNullOrEmpty(sourceCode)) {
-            throw new DexterRuntimeException("Invalide Parameter of sourceCode: null or empty.  fileName:" + fileName);
+            throw new DexterRuntimeException("Invalid Parameter of sourceCode: null or empty.  fileName:" + fileName);
         }
 
         final Map<String, Object> body = new HashMap<String, Object>();

@@ -430,7 +430,7 @@ public class DexterMarker {
      */
     public static Defect markerToIncompleteDefect(final IMarker marker) {
         if (marker == null || marker.exists() == false) {
-            throw new DexterRuntimeException("Invalid Parameter : marker is null or not exisit");
+            throw new DexterRuntimeException("Invalid Parameter : marker is null or does not exist");
         }
 
         Defect defect = null;

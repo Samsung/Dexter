@@ -677,7 +677,7 @@ macro getResultFilePathForCurrentFile()
 	hFile = GetCurrentBuf();
 
 	if(hFile == hNil){
-		Msg("cann't open current file to created result file path");
+		Msg("can't open current file to created result file path");
 		return nil;
 		Stop;
 	}

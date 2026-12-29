@@ -152,7 +152,7 @@ public class DexterAnalyzerThread extends Thread {
         final File file = new File(config.getSourceFileFullPath());
         if (file.exists() == false || file.isFile() == false) {
             logger.error(
-                    "cann't send a file to Dexter Server because it doesn't exist:" + config.getSourceFileFullPath());
+                    "can't send a file to Dexter Server because it doesn't exist:" + config.getSourceFileFullPath());
             return true;
         }
 

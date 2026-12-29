@@ -62,8 +62,8 @@ up to less anticipated like "usleep misuse" (see [the full list of checkers here
 you fall into any of the categories:
 <ul>
 <li> A coder who hates coding gremlins
-<li> A developer who is so passionate about coding that sometimes forget about quality (we all do!)
-<li> A developer who needs a peer reviewer (but is to shy to ask)
+<li> A developer who is so passionate about coding that they sometimes forget about quality (we all do!)
+<li> A developer who needs a peer reviewer (but is too shy to ask)
 <li> A software engineer who wants to elevate the rank of their code
 <li> A static analysis engine developer who needs UI and server-side features
 </ul>
@@ -85,7 +85,7 @@ See which ones!
 
 <img src="../master/wiki/images/logos/EclipseLogo.svg" height="50px" width="auto" title="Not loading? Click to see full size!"/>
 
-**Eclipse** IDE for Java (Kepler 4.3 and highers)
+**Eclipse** IDE for Java (Kepler 4.3 and higher)
 
 <img src="../master/wiki/images/logos/MicrosoftVisualStudioLogo.svg" height="50px" width="auto" title="Not loading? Click to see full size!"/>
 
@@ -183,7 +183,7 @@ Then - if you are feeling brave and creative - just hit us with a clever GitHub 
 - make sure your text file encoding setting is 'UTF-8' : Eclipse > Preferences > General > Workspace
 - import Dexter Projects that you already downloaded except dexter-server project
 - use 'gradle build' command in a command line console : '/project' folder
-- refresh all projects in eclipse, then all errors should disapear
+- refresh all projects in eclipse, then all errors should disappear
 
 ## Build Dexter CLI
 - use ant script on build-install.xml file in dexter-executor project
@@ -193,7 +193,7 @@ Then - if you are feeling brave and creative - just hit us with a clever GitHub 
 
 ## Build Dexter Daemon for source insight
 - open dexter-daemon.product file in dexter-daemon project
-- click 'Eclipse Product export wizard' link on the 'Exporting' tab in a editor
+- click 'Eclipse Product export wizard' link on the 'Exporting' tab in an editor
 - set the fields - Root directory:dexter-daemon  Destination/Directory: your directory
 - click "Finish" button
 - check export folder, it should contain dexter-daemon folder
@@ -207,7 +207,7 @@ Then - if you are feeling brave and creative - just hit us with a clever GitHub 
 - create a Feature project in Eclipse
 - include all of Dexter projects without dexter-daemon and dexter-cppcheck projects
 - create update site on the feature.xml file
-- include your feature and build all, then you will see the feature and plugins folders in you update project
+- include your feature and build all, then you will see the feature and plugins folders in your update project
 - you can make an update site or just copy plugin folder into your new Eclipse
 - then, you can use Dexter
 
@@ -219,7 +219,7 @@ In order to build a plugin for Visual Studio you need what follows:
 
 To build a plugin:
 - open a solution file "dexter-vs.sln" located in project/dexter-vs directory
-- right click on "Build/Rebuild dexter-vs". NuGet will download all required dependencies and Visual Studio will rebuild you project
+- right click on "Build/Rebuild dexter-vs". NuGet will download all required dependencies and Visual Studio will rebuild your project
 - after this, you should have a self-installing extension file "dexter.vsix" located in "dexter-vs/bin/{ConfigurationName}"
 - you can install an extension by double clicking it
 
@@ -244,7 +244,7 @@ i.e. get rid of all the development changes.
 <summary>
 You can use Swagger to know more about Dexter API
 </summary>
-Web page with Dexter API documentation in Swagger will be available during Dexter server running on the same host and post as Dexter server.
+Web page with Dexter API documentation in Swagger will be available during Dexter server running on the same host and port as Dexter server.
 You can find it under [host]:[port]/api/api-docs address. 
 </details>
 

@@ -105,7 +105,7 @@ adminSEApp.controller('adminSECtrl', function ($scope, $http, $location, $routeP
             hideLoadingImage();
 
             if (!isHttpResultOK(result)) {
-                alert("Error occured while updating the didList, please contact to SE admin.");
+                alert("Error occurred while updating the didList, please contact to SE admin.");
                 return;
             }
 
@@ -166,7 +166,7 @@ adminSEApp.controller('adminSECtrl', function ($scope, $http, $location, $routeP
             hideLoadingImage();
 
             if (!isHttpResultOK(result)) {
-                alert("Error occured while updating the modulePathList, please contact to SE admin.");
+                alert("Error occurred while updating the modulePathList, please contact to SE admin.");
                 return;
             }
 
@@ -193,7 +193,7 @@ adminSEApp.controller('adminSECtrl', function ($scope, $http, $location, $routeP
             hideLoadingImage();
 
             if (!isHttpResultOK(result)) {
-                alert("Error occured while updating the modulePathList, please contact to SE admin.");
+                alert("Error occurred while updating the modulePathList, please contact to SE admin.");
                 return;
             }
 

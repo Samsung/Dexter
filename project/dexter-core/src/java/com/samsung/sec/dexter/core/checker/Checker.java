@@ -118,7 +118,7 @@ public class Checker implements IChecker {
     @Override
     public String getProperty(final String key) {
         if (Strings.isNullOrEmpty(key)) {
-            logger.error("Invalide Paramether: key");
+            logger.error("Invalid Parameter: key");
             return "";
         }
 
